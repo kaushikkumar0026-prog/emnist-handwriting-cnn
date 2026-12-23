@@ -1,4 +1,5 @@
 # Handwritten OCR & Explainable CNN Suite
+https://emnist-handwriting-cnn-1.onrender.com/ (NOTE: Render's free tier may take ~30–50 seconds to wake up after sitting idle)
 
 An interactive PyTorch web application for **single-character recognition**, **Grad-CAM visual explainability**, and **multi-character word/code OCR** trained on the `EMNIST Balanced` dataset (47 classes: digits `0–9`, uppercase `A–Z`, and 11 distinct lowercase letters `a, b, d, e, f, g, h, n, q, r, t`).
 
